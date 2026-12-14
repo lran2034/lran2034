@@ -8,7 +8,7 @@
   <sub><a href="https://github.com/lran2034">中文</a> · English</sub>
 </p>
 
-I'm 林然2034 (lran2034). The five lands on the map are the five directions I'm exploring: **Bamboo Scroll Forest** (writing), **Red Shadow Peak** (video), **Painted Terrace** (images), **Code Foundry** (coding) and **Listening Lake** (audio).
+I'm 林然2034 (Lran2034), and my official website is [lran2034.com](https://lran2034.com/). The five lands on the map are the five directions I'm exploring: **Bamboo Scroll Forest** (writing), **Red Shadow Peak** (video), **Painted Terrace** (images), **Code Foundry** (coding) and **Listening Lake** (audio).
 
 ## One storyboard, two AIs, two films
 
