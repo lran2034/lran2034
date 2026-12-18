@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lran2034/lran2034/main/assets/lran2034-banner-dark.jpg">
-  <img src="assets/lran2034-banner-light.jpg" width="100%" alt="林然2034 的 AI 探险地图：青简林、赤影峰、丹青台、铸码城、听澜湖五块大陆，林然站在地图右侧">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lran2034/lran2034/main/assets/lran2034-map-dark.jpg">
+  <img src="assets/lran2034-map-light.jpg" width="100%" alt="林然2034 的 AI 探险地图：Q 版林然站在右下角，指向左边的青简林、赤影峰、丹青台、铸码城、听澜湖五块大陆">
 </picture>
 
 <p align="center">

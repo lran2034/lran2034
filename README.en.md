@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lran2034/lran2034/main/assets/lran2034-banner-dark.jpg">
-  <img src="assets/lran2034-banner-light.jpg" width="100%" alt="The AI exploration map of lran2034 (林然2034): five lands for writing, video, images, coding and audio">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lran2034/lran2034/main/assets/lran2034-map-dark.jpg">
+  <img src="assets/lran2034-map-light.jpg" width="100%" alt="The AI exploration map of lran2034 (林然2034): chibi Lin Ran standing in the bottom-right corner, pointing left across five lands for writing, video, images, coding and audio">
 </picture>
 
 <p align="center">
