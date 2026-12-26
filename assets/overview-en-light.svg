@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="348" viewBox="0 0 846 348" role="img" aria-label="Lran2034 overview: 15 published works, 160 free stickers, 127 verified 2026 AI events, 180 atlas entries, Day 40">
+  <defs>
+    <linearGradient id="bg_en_light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcf8ef"/>
+      <stop offset="100%" stop-color="#f3ebdc"/>
+    </linearGradient>
+    <pattern id="grid_en_light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(102, 94, 82, 0.085)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="scan_en_light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d8290" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0d8290" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0d8290" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pnClip_en_light"><rect x="1" y="1" width="844" height="346" rx="13.5"/></clipPath>
+    <clipPath id="avClip_en_light"><circle cx="41" cy="30" r="18"/></clipPath>
+    <style>
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes scan { 0% { transform: translateY(-60px); } 100% { transform: translateY(360px); } }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .live-dot { animation: pulse 2.2s ease-in-out infinite; }
+      .scanline { animation: scan 7.4s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor, .live-dot, .scanline { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="844.5" height="346.5" rx="14" fill="url(#bg_en_light)" stroke="#d5cbb8" stroke-width="1.2"/>
+  <g clip-path="url(#pnClip_en_light)">
+    <rect x="0" y="0" width="846" height="348" fill="url(#grid_en_light)"/>
+    <rect class="scanline" x="0" y="0" width="846" height="52" fill="url(#scan_en_light)"/>
+  </g>
+
+  <!-- Corner blueprint ticks -->
+  <path d="M 10 20 L 10 10 L 20 10 M 826 10 L 836 10 L 836 20 M 10 328 L 10 338 L 20 338 M 826 338 L 836 338 L 836 328" fill="none" stroke="#0d8290" stroke-opacity="0.42" stroke-width="1.2"/>
+
+  <!-- Official Website Avatar Logo (embedded Base64, zero external request) -->
+  <circle cx="41" cy="30" r="19.5" fill="none" stroke="rgba(13, 130, 144, 0.55)" stroke-width="1.5"/>
+  <circle cx="41" cy="30" r="18" fill="rgba(255, 255, 255, 0.85)"/>
+  <image href="data:image/jpeg;base64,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" x="23" y="12" width="36" height="36" preserveAspectRatio="xMidYMid slice" clip-path="url(#avClip_en_light)"/>
+
+  
+  <text x="70" y="35.5" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="20.5" font-weight="750" letter-spacing="-0.3" fill="#24211c">Lran2034</text>
+  <circle cx="173" cy="29.5" r="2.2" fill="#d9362b"/>
+  <path d="M686 988Q679 988 665 983Q627 968 627 938Q633 878 633 840L634 483Q634 473 633 473Q632 473 629 516Q624 540 497 727Q427 830 402 830Q390 830 390 816Q390 806 400 790Q477 669 549 507Q580 433 598 377Q534 383 514 383Q476 383 455 323Q455 310 469 310Q474 310 488 313Q502 316 521 316L634 308V125Q634 105 626 93.5Q618 82 618 76Q618 61 642 61Q660 61 685 70Q710 79 710 100L709 303Q823 294 836.5 289.5Q850 285 856 285Q862 285 876 290Q914 307 914 332Q914 355 886 359L729 370Q855 622 978 740Q994 753 994 763Q994 773 977 788Q960 803 942 803Q923 803 913 791Q854 725 807 647Q715 500 713 489Q710 457 709 457L707 958Q707 988 686 988ZM297 984Q274 984 257.5 968.5Q241 953 241 940Q241 929 246 907Q251 885 252 837Q252 611 256 524Q227 602 131 723Q71 797 51 797Q39 797 39 782Q39 771 51 754Q159 602 239 401L134 408Q98 408 78 356Q77 353 77 349Q77 335 92 335Q117 340 133 340Q145 340 257 333L259 148Q259 131 251 119Q243 107 243 99Q243 83 262 83Q276 83 299 91Q322 99 326.5 107Q331 115 331 128L328 328Q384 327 395.5 322.5Q407 318 415 318Q423 318 436 327.5Q449 337 459 349Q469 361 469 370Q469 386 441 389L328 394L327 458Q331 455 343 455Q363 455 420 516Q474 568 474 584Q474 601 459 615Q444 629 432 629Q419 629 408 616Q360 553 326 521L321 954Q321 984 297 984Z" transform="translate(184.0 21.5) scale(0.01650)" fill="#575148"/><path d="M117 762Q102 762 102 749Q102 736 122 721Q204 661 279 572Q222 501 202.5 484.5Q183 468 183 456Q183 445 196 433Q209 421 219 421Q241 421 320 517L355 461Q314 416 275 388Q261 375 261 363Q261 352 275 340.5Q289 329 296 329Q315 329 385 403Q410 348 424 291L290 302Q212 427 127 502Q106 521 98 521Q85 521 85 507Q85 497 95 483Q232 303 278 168Q296 117 296 110Q296 96 295 91Q295 73 309 73Q317 73 333 81Q377 100 377 122Q377 136 356.5 178.5Q336 221 327 237L450 227Q487 227 499.5 240.5Q512 254 512 262Q512 271 507.5 276.5Q503 282 502 286Q494 320 484 352Q486 352 488 352Q493 352 503 354.5Q513 357 533 357L615 351Q628 270 628 137Q628 108 615 93Q609 87 609 80Q609 66 628 66Q703 66 703 108Q703 270 689 346L788 339Q816 336 826 332Q836 328 844 328Q853 328 867 337Q902 358 902 377Q902 393 874 396L708 408Q814 575 947 664Q964 674 964 683Q964 693 952 703Q925 727 904 727Q885 727 808 643Q722 549 664 449Q627 559 544 640Q482 700 422 728Q399 737 394 737Q378 737 378 722Q378 711 395 697Q472 638 527 561.5Q582 485 601 416Q557 419 547 419Q526 419 509 412Q493 406 476 374Q431 499 341 598Q251 699 163 744Q127 762 117 762ZM819 323Q807 323 796 309Q749 242 726 222.5Q703 203 703 193Q703 183 717 173Q731 163 741 163Q757 163 808.5 218.5Q860 274 860 289Q860 299 845 311Q830 323 819 323ZM907 982Q895 982 880 964Q828 895 731 808Q718 797 718 782Q718 767 733 756Q748 745 756 745Q764 745 786 762Q808 779 835.5 804.5Q863 830 889 856.5Q915 883 933.5 904.5Q952 926 952 937Q952 949 934.5 965.5Q917 982 907 982ZM656 965Q642 965 623 933Q586 873 524 804Q514 791 514 781Q514 772 526.5 759.5Q539 747 549 747Q574 747 657 850Q703 909 703 924Q703 935 692.5 944.5Q682 954 671 959.5Q660 965 656 965ZM82 943Q82 930 93 919Q163 848 205 767Q217 747 227 747Q233 747 244 751Q275 764 275 783Q275 795 244 844.5Q213 894 192.5 922.5Q172 951 155.5 969Q139 987 129 987Q119 987 100.5 972.5Q82 958 82 943ZM439 961Q423 961 410 930Q390 873 344 807Q335 795 335 786Q335 764 374 751Q391 751 422.5 800Q454 849 472 885Q490 921 490 925Q490 932 473.5 946.5Q457 961 439 961Z" transform="translate(200.8 21.5) scale(0.01650)" fill="#575148"/><path d="M104 890Q78 890 64.5 872Q51 854 51 840Q51 826 56.5 817Q62 808 68 801.5Q74 795 78 789Q107 738 169.5 668.5Q232 599 305.5 538.5Q379 478 411.5 429Q444 380 444 335Q444 291 416 264Q388 237 329 237Q213 237 177 331Q165 361 135 361Q119 361 105.5 341.5Q92 322 92 309Q92 297 106.5 273Q121 249 150 224Q222 161 322 161Q422 161 476 208.5Q530 256 530 328Q530 399 485.5 462Q441 525 366 588Q219 707 156 809Q195 805 294 805L440 806L505 805Q521 805 533 825Q545 845 545 864Q545 887 524 887Q514 887 476.5 883Q439 879 245 879Q165 879 104 890Z" transform="translate(217.6 21.5) scale(0.01650)" fill="#575148"/><path d="M302 829Q351 829 384 788Q450 709 450 514Q450 321 376 259Q349 236 318 236Q257 236 204 318.5Q151 401 151 536Q151 673 179 744Q212 829 302 829ZM119 796Q67 702 67 559Q67 417 106 312Q123 267 141 241Q159 215 173 215Q187 215 194 224Q248 161 318 161Q387 161 437 210Q534 304 534 526Q534 682 477 789Q414 904 296 904Q178 904 119 796Z" transform="translate(227.8 21.5) scale(0.01650)" fill="#575148"/><path d="M285 904Q205 904 155 883Q105 862 63 821Q53 811 53 793Q53 776 65 756.5Q77 737 89 737Q99 737 107 745Q139 784 177.5 806.5Q216 829 278 829Q339 829 380.5 806Q422 783 441 745Q460 707 460 663Q460 605 419.5 569.5Q379 534 315 534Q279 534 234 543Q216 543 204.5 525Q193 507 193 490Q193 470 210 469Q341 456 401 395Q429 366 429 329Q429 235 318 235Q228 235 155 314Q144 329 129 329Q125 329 107 317Q89 305 89 284Q89 263 102 253Q189 161 316 161Q403 161 457 203.5Q511 246 511 316Q511 452 413 482Q421 482 459 504.5Q497 527 520 567Q543 607 543 667Q543 726 514 781.5Q485 837 425.5 870.5Q366 904 285 904Z" transform="translate(238.0 21.5) scale(0.01650)" fill="#575148"/><path d="M433 897Q413 897 391.5 888.5Q370 880 370 863Q372 793 372 729Q124 742 113.5 745Q103 748 92 748Q79 748 62 732Q45 716 45 698Q45 682 53.5 669.5Q62 657 71.5 645.5Q81 634 88 625Q275 330 305 274Q335 218 353 174Q358 163 370 163Q380 163 394 173Q426 197 426 223Q426 229 404 263Q220 561 147 667L372 657Q372 462 369 355Q369 339 394 339Q413 339 434 347.5Q455 356 455 373Q453 462 453 654L506 650Q528 647 540 647Q555 647 565.5 668Q576 689 576 705Q576 727 559 727L466 725L453 726Q453 800 457 881Q457 897 433 897Z" transform="translate(248.2 21.5) scale(0.01650)" fill="#575148"/>
+  <line x1="269" y1="20" x2="269" y2="40" stroke="#d5cbb8" stroke-width="1"/>
+  <text x="281" y="34" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11.2" font-weight="600" letter-spacing="0.4" fill="#665e52">AI EXPLORER</text>
+  <g transform="translate(514, 17)">
+    <rect x="0" y="0" width="122" height="28" rx="14" fill="rgba(36, 33, 28, 0.05)" stroke="#d5cbb8" stroke-width="1"/>
+    <circle class="live-dot" cx="15" cy="14" r="3.6" fill="#0d8290"/>
+    <text x="26" y="17.8" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.2" font-weight="700" letter-spacing="0.4" fill="#24211c">DAY 40 &#183; LIVE</text>
+  </g>
+  <g transform="translate(646, 17)">
+    <rect x="0" y="0" width="178" height="28" rx="14" fill="rgba(13, 130, 144, 0.10)" stroke="rgba(13, 130, 144, 0.36)" stroke-width="1.2"/>
+    <text x="89" y="17.8" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.4" font-weight="700" letter-spacing="0.15" fill="#0d8290">Explore lran2034.com &#8599;</text>
+  </g>
+  <line x1="22" y1="60" x2="824" y2="60" stroke="#d5cbb8" stroke-width="1"/>
+
+  <!-- Right log panel -->
+  <rect x="378" y="76" width="446" height="145" rx="9" fill="#fbf7ee" stroke="#d5cbb8" stroke-width="1"/>
+  <text x="396" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="9.8" font-weight="700" letter-spacing="1.1" fill="#0d8290">LATEST SHIPPED // CATALOG.JSON</text>
+  <text x="808" y="94" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" fill="#665e52">SYNCED</text>
+  
+    <g transform="translate(396, 105)">
+      <text x="0" y="13" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" fill="#665e52">12-20</text>
+      <circle cx="52" cy="9" r="4" fill="#4f8a6e"/>
+      <text x="65" y="13" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" font-weight="600" fill="#24211c">Antigravity Account Verify</text>
+      <text x="412" y="13" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" fill="#665e52">WRITING</text>
+      <line x1="0" y1="24" x2="412" y2="24" stroke="#d5cbb8" stroke-opacity="0.55" stroke-width="0.8"/>
+    </g>
+    <g transform="translate(396, 139)">
+      <text x="0" y="13" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" fill="#665e52">12-15</text>
+      <circle cx="52" cy="9" r="4" fill="#7c5ac6"/>
+      <text x="65" y="13" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" font-weight="600" fill="#24211c">Luo River Goddess Scroll</text>
+      <text x="412" y="13" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" fill="#665e52">CODING</text>
+      <line x1="0" y1="24" x2="412" y2="24" stroke="#d5cbb8" stroke-opacity="0.55" stroke-width="0.8"/>
+    </g>
+    <g transform="translate(396, 173)">
+      <text x="0" y="13" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" fill="#665e52">12-14</text>
+      <circle cx="52" cy="9" r="4" fill="#b8891d"/>
+      <text x="65" y="13" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" font-weight="600" fill="#24211c">AI Four-Quadrant Atlas</text>
+      <text x="412" y="13" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" fill="#665e52">IMAGES</text>
+      
+    </g>
+  <text x="396" y="211" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" fill="#665e52">$ open lran2034.com/works/ <tspan fill="#0d8290">&#8594; 15 works ready</tspan></text>
+  <rect class="cursor" x="708" y="201" width="6.5" height="12" rx="1" fill="#0d8290"/>
+
+  <!-- Left 2x2 counters -->
+  
+    <g transform="translate(22, 76)">
+      <rect x="0" y="0" width="162" height="68" rx="9" fill="#fbf7ee" stroke="#d5cbb8" stroke-width="1"/>
+      <rect x="0" y="14" width="3" height="40" rx="1.5" fill="#0d8290"/>
+      <text x="14" y="34" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="25" font-weight="700" fill="#24211c">15</text>
+      <text x="14" y="49" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" font-weight="700" letter-spacing="0.85" fill="#0d8290">PUBLISHED WORKS</text>
+      <text x="14" y="61" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="9.8" fill="#665e52">live on lran2034.com</text>
+    </g>
+    <g transform="translate(194, 76)">
+      <rect x="0" y="0" width="162" height="68" rx="9" fill="#fbf7ee" stroke="#d5cbb8" stroke-width="1"/>
+      <rect x="0" y="14" width="3" height="40" rx="1.5" fill="#b8891d"/>
+      <text x="14" y="34" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="25" font-weight="700" fill="#24211c">160</text>
+      <text x="14" y="49" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" font-weight="700" letter-spacing="0.85" fill="#b8891d">FREE STICKERS</text>
+      <text x="14" y="61" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="9.8" fill="#665e52">127 evergreen + 33 zodiac</text>
+    </g>
+    <g transform="translate(22, 153)">
+      <rect x="0" y="0" width="162" height="68" rx="9" fill="#fbf7ee" stroke="#d5cbb8" stroke-width="1"/>
+      <rect x="0" y="14" width="3" height="40" rx="1.5" fill="#b5573b"/>
+      <text x="14" y="34" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="25" font-weight="700" fill="#24211c">127</text>
+      <text x="14" y="49" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" font-weight="700" letter-spacing="0.85" fill="#b5573b">2026 AI EVENTS</text>
+      <text x="14" y="61" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="9.8" fill="#665e52">90 sourced records</text>
+    </g>
+    <g transform="translate(194, 153)">
+      <rect x="0" y="0" width="162" height="68" rx="9" fill="#fbf7ee" stroke="#d5cbb8" stroke-width="1"/>
+      <rect x="0" y="14" width="3" height="40" rx="1.5" fill="#4f8a6e"/>
+      <text x="14" y="34" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="25" font-weight="700" fill="#24211c">180</text>
+      <text x="14" y="49" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" font-weight="700" letter-spacing="0.85" fill="#4f8a6e">ATLAS ENTRIES</text>
+      <text x="14" y="61" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="9.8" fill="#665e52">Science, PNAS &amp; docs</text>
+    </g>
+
+  <!-- Bottom spectrum -->
+  <line x1="22" y1="234" x2="824" y2="234" stroke="#d5cbb8" stroke-width="0.9"/>
+  <text x="22" y="253" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="9.8" font-weight="700" letter-spacing="1.1" fill="#665e52">FIVE LANDS SPECTRUM</text>
+  <text x="824" y="253" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="9.8" fill="#665e52">PRIMARY + CROSS-LAND ARCHIVE</text>
+  <rect x="22" y="264" width="209" height="10" rx="5" fill="#4f8a6e"/><rect x="234" y="264" width="91" height="10" rx="5" fill="#b5573b"/><rect x="328" y="264" width="162" height="10" rx="5" fill="#b8891d"/><rect x="493" y="264" width="209" height="10" rx="5" fill="#7c5ac6"/><rect x="705" y="264" width="116" height="10" rx="5" fill="#5b7fa3"/>
+  
+      <g transform="translate(22, 288)">
+        <circle cx="5" cy="7" r="4" fill="#4f8a6e"/>
+        <text x="15" y="10.5" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.8" font-weight="700" fill="#24211c">Writing (9)</text>
+        <text x="15" y="26" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="10.5" fill="#665e52">Bamboo Scroll</text>
+      </g>
+      <g transform="translate(184, 288)">
+        <circle cx="5" cy="7" r="4" fill="#b5573b"/>
+        <text x="15" y="10.5" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.8" font-weight="700" fill="#24211c">Video (4)</text>
+        <text x="15" y="26" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="10.5" fill="#665e52">Red Shadow</text>
+      </g>
+      <g transform="translate(346, 288)">
+        <circle cx="5" cy="7" r="4" fill="#b8891d"/>
+        <text x="15" y="10.5" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.8" font-weight="700" fill="#24211c">Images (7)</text>
+        <text x="15" y="26" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="10.5" fill="#665e52">Painted Terrace</text>
+      </g>
+      <g transform="translate(508, 288)">
+        <circle cx="5" cy="7" r="4" fill="#7c5ac6"/>
+        <text x="15" y="10.5" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.8" font-weight="700" fill="#24211c">Coding (9)</text>
+        <text x="15" y="26" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="10.5" fill="#665e52">Code Foundry</text>
+      </g>
+      <g transform="translate(670, 288)">
+        <circle cx="5" cy="7" r="4" fill="#5b7fa3"/>
+        <text x="15" y="10.5" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.8" font-weight="700" fill="#24211c">Audio (5)</text>
+        <text x="15" y="26" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="10.5" fill="#665e52">Listening Lake</text>
+      </g>
+</svg>
