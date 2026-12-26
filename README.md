@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://lran2034.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lran2034/lran2034/main/assets/lran2034-map-dark.jpg?v=c5380c42"><img src="assets/lran2034-map-light.jpg?v=ee31430e" width="100%" alt="Lran2034 (林然2034) AI Exploration Map spanning five lands"></picture></a>
+  <a href="https://lran2034.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/lran2034-map-dark.jpg?v=c5380c42"><img src="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/lran2034-map-light.jpg?v=ee31430e" width="100%" alt="Lran2034 (林然2034) AI Exploration Map spanning five lands"></picture></a>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://lran2034.com/works/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lran2034/lran2034/main/assets/overview-en-dark.svg?v=37d44bd9"><img src="assets/overview-en-light.svg?v=55927885" width="100%" alt="Lran2034 overview: 15 published works, 160 free stickers, 127 verified 2026 AI events, 180 atlas entries, Day 40"></picture></a>
+  <a href="https://lran2034.com/works/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-en-dark.webp?v=56a8399c"><img src="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-en-light.webp?v=28e316e6" width="100%" alt="Lran2034 overview: 15 published works, 160 free stickers, 127 verified 2026 AI events, 180 atlas entries"></picture></a>
 </p>
 
 | Land | Focus | Highlights on [lran2034.com](https://lran2034.com/works/) |
@@ -28,9 +28,6 @@
   <a href="https://lran2034.com/">Website</a> &#183;
   <a href="https://x.com/lran2034">X</a> &#183;
   <a href="https://www.youtube.com/@lran2034">YouTube</a> &#183;
-  <a href="https://space.bilibili.com/3546716200503812">Bilibili</a> &#183;
-  <a href="https://v.douyin.com/NcbMeg9XEFY/">Douyin</a> &#183;
-  <a href="https://xhslink.cn/o/9XMPkvQt7Kq">RedNote</a> &#183;
   <a href="https://lran2034.com/tools/">Tools</a> &#183;
   <a href="https://lran2034.com/feed.xml">RSS</a> &#183;
   <a href="https://lran2034.com/llms.txt">llms.txt</a>

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://lran2034.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lran2034/lran2034/main/assets/lran2034-map-dark.jpg?v=c5380c42"><img src="assets/lran2034-map-light.jpg?v=ee31430e" width="100%" alt="林然2034 的 AI 探险地图：青简林、赤影峰、丹青台、铸码城、听澜湖五块大陆"></picture></a>
+  <a href="https://lran2034.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/lran2034-map-dark.jpg?v=c5380c42"><img src="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/lran2034-map-light.jpg?v=ee31430e" width="100%" alt="林然2034 的 AI 探险地图：青简林、赤影峰、丹青台、铸码城、听澜湖五块大陆"></picture></a>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://lran2034.com/works/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lran2034/lran2034/main/assets/overview-zh-dark.svg?v=79b1cba7"><img src="assets/overview-zh-light.svg?v=c449c52f" width="100%" alt="林然2034 探险总览：已上线 15 件作品，160 张免费手绘表情，127 件核验 2026 大事，180 条四象限出处，探险第 40 天"></picture></a>
+  <a href="https://lran2034.com/works/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-zh-dark.webp?v=9e7ba88d"><img src="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-zh-light.webp?v=8f430afb" width="100%" alt="林然2034 探险总览：已上线 15 件作品，160 张免费手绘表情，127 件核验 2026 大事，180 条四象限出处"></picture></a>
 </p>
 
 | 大陆 | 方向 | 官网 [lran2034.com](https://lran2034.com/works/) 代表内容 |
@@ -28,9 +28,6 @@
   <a href="https://lran2034.com/">官网</a> &#183;
   <a href="https://x.com/lran2034">X</a> &#183;
   <a href="https://www.youtube.com/@lran2034">YouTube</a> &#183;
-  <a href="https://space.bilibili.com/3546716200503812">B站</a> &#183;
-  <a href="https://v.douyin.com/NcbMeg9XEFY/">抖音</a> &#183;
-  <a href="https://xhslink.cn/o/9XMPkvQt7Kq">小红书</a> &#183;
   <a href="https://lran2034.com/tools/">工具箱</a> &#183;
   <a href="https://lran2034.com/feed.xml">RSS</a> &#183;
   <a href="https://lran2034.com/llms.txt">llms.txt</a>
