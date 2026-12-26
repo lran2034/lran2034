@@ -1,0 +1,85 @@
+name: Sync Lran2034 Profile Metrics
+
+on:
+  schedule:
+    # Daily at 00:15 UTC (08:15 Asia/Shanghai)
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Update expedition day, catalog counts, and SVG cache hashes
+        env:
+          START_DATE: "2026-11-17"
+          CATALOG_URL: "https://lran2034.com/data/catalog.json"
+        run: |
+          node --input-type=module -e '
+            import crypto from "node:crypto";
+            import fs from "node:fs";
+            import path from "node:path";
+            const sha8 = (s) => crypto.createHash("sha256").update(s).digest("hex").slice(0, 8);
+            const cRes = await fetch(process.env.CATALOG_URL);
+            if (!cRes.ok) throw new Error("catalog fetch failed: " + cRes.status);
+            const catalog = await cRes.json();
+            const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()).split("-").map(Number);
+            const s = process.env.START_DATE.split("-").map(Number);
+            const day = Math.max(1, Math.floor((Date.UTC(parts[0], parts[1] - 1, parts[2]) - Date.UTC(s[0], s[1] - 1, s[2])) / 86400000) + 1);
+            const total = catalog.works.length;
+            const svgHashes = new Map();
+            if (fs.existsSync("assets")) {
+              for (const f of fs.readdirSync("assets")) {
+                if (!f.endsWith(".svg")) continue;
+                const fp = path.join("assets", f);
+                const prev = fs.readFileSync(fp, "utf8");
+                const next = prev
+                  .replace(/DAY \d+/g, `DAY ${day}`)
+                  .replace(/Day \d+/g, `Day ${day}`)
+                  .replace(/\b\d+ WORKS\b/g, `${total} WORKS`)
+                  .replace(/\b\d+ works ready\b/g, `${total} works ready`)
+                  .replace(/\b\d+ published works\b/g, `${total} published works`)
+                  .replace(/(font-size="25"[^>]*>)\d+(<\/text>\s*<text[^>]*>PUBLISHED WORKS)/g, `$1${total}$2`);
+                if (next !== prev) fs.writeFileSync(fp, next, "utf8");
+                svgHashes.set(f, sha8(next));
+              }
+            }
+            if (fs.existsSync("README.md")) {
+              const prev = fs.readFileSync("README.md", "utf8");
+              let next = prev
+                .replace(/DAY \d+/g, `DAY ${day}`)
+                .replace(/Day \d+/g, `Day ${day}`)
+                .replace(/\b\d+ published works\b/g, `${total} published works`)
+                .replace(/\bAll \d+ Works\b/g, `All ${total} Works`)
+                .replace(/\bCatalog \(\d+\)/g, `Catalog (${total})`);
+              for (const [svgName, hash] of svgHashes.entries()) {
+                const escaped = svgName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+                next = next.replace(new RegExp(`(assets/${escaped})(\\?v=[0-9a-f]{8})?`, "g"), `$1?v=${hash}`);
+              }
+              if (next !== prev) fs.writeFileSync("README.md", next, "utf8");
+            }
+            console.log(`Synced Day ${day}, ${total} works.`);
+          '
+
+      - name: Commit changes if updated
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md assets/*.svg
+            git commit -m "chore: auto-sync profile day & catalog counts"
+            git push
+          else
+            echo "No changes to commit."
+          fi
