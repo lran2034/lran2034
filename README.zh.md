@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://lran2034.com/works/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-zh-dark.webp?v=9e7ba88d"><img src="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-zh-light.webp?v=8f430afb" width="100%" alt="林然2034 探险总览：已上线 15 件作品，160 张免费手绘表情，127 件核验 2026 大事，180 条四象限出处"></picture></a>
+  <a href="https://lran2034.com/works/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-zh-dark.webp?v=40599bb9"><img src="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-zh-light.webp?v=0a58b1a3" width="100%" alt="林然2034 探险总览：已上线 15 件作品，160 张免费手绘表情，127 件核验 2026 大事，180 条四象限出处"></picture></a>
 </p>
 
 | 大陆 | 方向 | 官网 [lran2034.com](https://lran2034.com/works/) 代表内容 |

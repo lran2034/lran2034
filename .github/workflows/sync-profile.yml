@@ -1,0 +1,67 @@
+name: Auto-Sync Overview Cards
+
+on:
+  schedule:
+    # Twice daily: 01:00 & 13:00 UTC (09:00 & 21:00 Asia/Shanghai)
+    - cron: "0 1,13 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Force re-render even if catalog fingerprint is unchanged"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fast check for catalog updates
+        id: check
+        run: node .github/scripts/sync-profile.mjs --check-only
+
+      - name: Install CJK font & Pillow
+        if: steps.check.outputs.changed == 'true' || inputs.force == true
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk
+          python3 -m pip install --quiet pillow
+
+      - name: Render 2x WebP overview cards & update README hashes
+        if: steps.check.outputs.changed == 'true' || inputs.force == true
+        run: node .github/scripts/sync-profile.mjs --force
+
+      - name: Commit & push if updated
+        if: steps.check.outputs.changed == 'true' || inputs.force == true
+        id: push
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md README.zh.md assets/overview-*.webp .github/scripts/.last-sync.json
+            git commit -m "chore: auto-sync profile overview cards from lran2034.com"
+            git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No changes to commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Purge jsDelivr CDN cache
+        if: steps.push.outputs.pushed == 'true'
+        run: |
+          for f in overview-en-light.webp overview-en-dark.webp overview-zh-light.webp overview-zh-dark.webp; do
+            curl -fsS "https://purge.jsdelivr.net/gh/lran2034/lran2034@main/assets/${f}" > /dev/null || true
+          done
+          echo "Purged jsDelivr cache for 4 overview cards."

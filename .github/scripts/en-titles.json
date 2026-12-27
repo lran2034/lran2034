@@ -1,0 +1,91 @@
+{
+  "metrics": {
+    "stickersTotal": 160,
+    "stickersEvergreen": 127,
+    "stickersZodiac": 33,
+    "events2026": 127,
+    "events2026Sourced": 90,
+    "atlasEntries": 180
+  },
+  "lands": {
+    "qingjian": {
+      "nameEn": "Bamboo Scroll Forest",
+      "shortEn": "Bamboo Scroll",
+      "nameZh": "青简林",
+      "dirEn": "Writing",
+      "dirZh": "文字",
+      "light": "#4f8a6e",
+      "dark": "#6fc29a"
+    },
+    "chiying": {
+      "nameEn": "Red Shadow Peak",
+      "shortEn": "Red Shadow",
+      "nameZh": "赤影峰",
+      "dirEn": "Video",
+      "dirZh": "视频",
+      "light": "#b5573b",
+      "dark": "#e07a55"
+    },
+    "danqing": {
+      "nameEn": "Painted Terrace",
+      "shortEn": "Painted Terrace",
+      "nameZh": "丹青台",
+      "dirEn": "Images",
+      "dirZh": "图片",
+      "light": "#b8891d",
+      "dark": "#e8bb4a"
+    },
+    "zhuma": {
+      "nameEn": "Code Foundry",
+      "shortEn": "Code Foundry",
+      "nameZh": "铸码城",
+      "dirEn": "Coding",
+      "dirZh": "编程",
+      "light": "#7c5ac6",
+      "dark": "#a585f0"
+    },
+    "tinglan": {
+      "nameEn": "Listening Lake",
+      "shortEn": "Listening Lake",
+      "nameZh": "听澜湖",
+      "dirEn": "Audio",
+      "dirZh": "音频",
+      "light": "#5b7fa3",
+      "dark": "#9fc0e2"
+    }
+  },
+  "enTitles": {
+    "antigravity-verify": "Antigravity Account Verify",
+    "luoshenfu": "Luo River Goddess Scroll",
+    "ai-quadrants": "AI Four-Quadrant Atlas",
+    "pi-orca-ultra": "Pi + Orca Ultra Quota",
+    "all-models-assemble": "All Models: Assemble",
+    "gemini-api-video": "Gemini API Video Guide",
+    "mac-apps": "Mac Apps AI Audit",
+    "ai-events-2026": "2026 AI Year in Review",
+    "farewell-buffett": "Farewell Buffett",
+    "five-continents": "Five Continents Panorama",
+    "four-beauties": "Four Beauties 3D Stage",
+    "stickers": "Hand-Drawn Sticker Shop",
+    "x-ai-explorer": "X AI Badges Tool",
+    "google-ai-ultra": "Google AI Ultra Benefits",
+    "ai-anime-short": "8s AI Anime Short"
+  },
+  "zhTitles": {
+    "antigravity-verify": "Antigravity 账号验证免短信",
+    "luoshenfu": "《洛神赋》交互画卷",
+    "ai-quadrants": "林然 AI 四象限图鉴",
+    "pi-orca-ultra": "Pi + Orca 接入 Ultra 独立额度",
+    "all-models-assemble": "《万模集结，真身对决》",
+    "gemini-api-video": "Gemini API 自动出视频",
+    "mac-apps": "Mac 软件 AI 体检",
+    "ai-events-2026": "2026 年 AI 大事回顾",
+    "farewell-buffett": "《再见巴菲特》粒子肖像",
+    "five-continents": "五境长卷 · 双风画廊",
+    "four-beauties": "硅谷四大美人 3D 舞台",
+    "stickers": "手绘表情铺与生肖特展",
+    "x-ai-explorer": "X 主页挂主流 AI 金标",
+    "google-ai-ultra": "Google AI Ultra 福利指南",
+    "ai-anime-short": "8 秒手绘动画风短片"
+  }
+}

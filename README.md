@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://lran2034.com/works/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-en-dark.webp?v=56a8399c"><img src="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-en-light.webp?v=28e316e6" width="100%" alt="Lran2034 overview: 15 published works, 160 free stickers, 127 verified 2026 AI events, 180 atlas entries"></picture></a>
+  <a href="https://lran2034.com/works/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-en-dark.webp?v=7e173ff1"><img src="https://cdn.jsdelivr.net/gh/lran2034/lran2034@main/assets/overview-en-light.webp?v=61244f85" width="100%" alt="Lran2034 overview: 15 published works, 160 free stickers, 127 verified 2026 AI events, 180 atlas entries"></picture></a>
 </p>
 
 | Land | Focus | Highlights on [lran2034.com](https://lran2034.com/works/) |
